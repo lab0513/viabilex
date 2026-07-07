@@ -468,13 +468,6 @@ ul.indice span.detalle {
 
 .tarifa.principal .boton:hover { background: var(--papel); color: var(--tinta); }
 
-.nota-tarifas {
-  margin-top: 26px;
-  font-size: 0.82rem;
-  color: var(--tinta-suave);
-  font-style: italic;
-}
-
 /* Contacto */
 
 .contacto {
