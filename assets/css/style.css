@@ -194,15 +194,12 @@ nav.menu a.destacado:hover {
 }
 
 .heroe figcaption {
-  position: absolute;
-  bottom: -14px;
-  left: 26px;
-  background: var(--tinta);
-  color: var(--papel);
+  text-align: center;
+  color: var(--tinta-suave);
   font-size: 0.65rem;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
-  padding: 7px 14px;
+  padding: 14px 4px 6px;
 }
 
 /* ---------- Franja de confianza ---------- */
@@ -391,6 +388,28 @@ ul.indice span.detalle {
   padding: 40px 34px;
   display: flex;
   flex-direction: column;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarifa:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(29, 36, 51, 0.12);
+}
+
+.tarifa .insignia {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--dorado);
+  color: var(--tinta);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  white-space: nowrap;
 }
 
 .tarifa.principal {
