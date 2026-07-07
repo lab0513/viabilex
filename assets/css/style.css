@@ -28,6 +28,7 @@ body {
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 img { max-width: 100%; display: block; }
@@ -730,4 +731,46 @@ footer.pie {
   .contacto { grid-template-columns: 1fr; gap: 40px; }
   .dos-columnas { grid-template-columns: 1fr; }
   section.bloque { padding: 60px 0; }
+
+  /* En móvil, todo centrado */
+  .heroe > div { text-align: center; }
+  .heroe .entradilla { margin-left: auto; margin-right: auto; }
+  .acciones { flex-direction: column; align-items: stretch; }
+  .acciones .boton { text-align: center; }
+  .heroe figure { max-width: 420px; margin: 0 auto; }
+
+  .franja .contenedor {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cabeza-seccion {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .area { text-align: center; }
+
+  .paso { text-align: center; }
+  .paso .cifra::after { margin: 16px auto 0; }
+
+  .informe figure { max-width: 480px; margin: 0 auto; }
+  ul.indice { text-align: left; }
+
+  .tarifa { text-align: center; }
+  .tarifa ul { text-align: left; }
+
+  .contacto .lateral { text-align: center; }
+  form.formulario { text-align: left; }
+  form button.boton { justify-self: stretch; }
+
+  .pagina-gracias { text-align: center; }
+  .pagina-gracias .pasos-gracias { text-align: left; }
+
+  .pie { text-align: center; }
+  .pie .superior { flex-direction: column; align-items: center; }
+  .pie nav { justify-content: center; }
+  .pie .descargo { margin-left: auto; margin-right: auto; }
 }
