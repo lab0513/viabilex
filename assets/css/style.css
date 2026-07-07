@@ -186,10 +186,7 @@ nav.menu a.destacado:hover {
 
 .heroe figure {
   position: relative;
-  border: 1px solid var(--linea);
-  background: var(--blanco);
-  padding: 10px;
-  box-shadow: 14px 14px 0 var(--papel-hueso);
+  box-shadow: 0 22px 44px rgba(29, 36, 51, 0.22);
 }
 
 .heroe figure img {
@@ -341,10 +338,7 @@ section.bloque.hueso { background: var(--papel-hueso); }
 }
 
 .informe figure {
-  border: 1px solid var(--linea);
-  background: var(--blanco);
-  padding: 10px;
-  box-shadow: -14px 14px 0 var(--papel);
+  box-shadow: 0 22px 44px rgba(29, 36, 51, 0.22);
 }
 
 .informe figure img {
@@ -748,9 +742,6 @@ footer.pie {
   .heroe figure,
   .informe figure {
     margin: 0 -24px;
-    border: none;
-    padding: 0;
-    background: none;
     box-shadow: none;
   }
   .heroe figure img,
