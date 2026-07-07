@@ -718,7 +718,8 @@ footer.pie {
     background: var(--papel);
     border-bottom: 1px solid var(--linea);
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    text-align: center;
     padding: 20px 24px 28px;
     gap: 18px;
   }
