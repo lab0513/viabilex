@@ -129,6 +129,10 @@ nav.menu a.destacado:hover {
   padding: 84px 0 92px;
 }
 
+/* Las imágenes nunca dictan el ancho de la rejilla */
+.heroe > div, .heroe figure,
+.informe > div, .informe figure { min-width: 0; }
+
 .heroe .antetitulo {
   font-size: 0.75rem;
   letter-spacing: 0.28em;
@@ -754,6 +758,7 @@ footer.pie {
     aspect-ratio: 2 / 1;
     width: 100%;
   }
+  .heroe figure img { aspect-ratio: 12 / 5; }
   .heroe figcaption { padding: 12px 24px 0; }
 
   .franja .contenedor {
