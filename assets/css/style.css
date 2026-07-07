@@ -739,9 +739,21 @@ footer.pie {
   .heroe .entradilla { margin-left: auto; margin-right: auto; }
   .acciones { flex-direction: column; align-items: stretch; }
   .acciones .boton { text-align: center; }
-  /* Foto apaisada a todo el ancho del móvil, imagen completa */
-  .heroe figure { margin: 0 auto; box-shadow: 9px 9px 0 var(--papel-hueso); }
-  .heroe figure img { aspect-ratio: auto; }
+  /* Fotos en móvil: franja panorámica a sangre, bajita */
+  .heroe figure,
+  .informe figure {
+    margin: 0 -24px;
+    border: none;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .heroe figure img,
+  .informe figure img {
+    aspect-ratio: 2 / 1;
+    width: 100%;
+  }
+  .heroe figcaption { padding: 12px 24px 0; }
 
   .franja .contenedor {
     flex-direction: column;
@@ -760,8 +772,7 @@ footer.pie {
   .paso { text-align: center; }
   .paso .cifra::after { margin: 16px auto 0; }
 
-  .informe figure { margin: 0 auto; order: 2; box-shadow: -9px 9px 0 var(--papel); }
-  .informe figure img { aspect-ratio: auto; }
+  .informe figure { order: 2; }
   ul.indice { text-align: left; }
 
   .tarifa { text-align: center; }
