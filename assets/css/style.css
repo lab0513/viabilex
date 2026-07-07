@@ -461,6 +461,21 @@ ul.indice span.detalle {
 
 .tarifa .boton { text-align: center; }
 
+.tarifa .consultar-antes {
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--tinta-suave);
+}
+
+.tarifa.principal .consultar-antes { color: #b9c0d0; }
+
+.tarifa .consultar-antes:hover { color: var(--granate); text-decoration: underline; }
+
+.tarifa.principal .consultar-antes:hover { color: var(--papel); }
+
 .tarifa.principal .boton {
   border-color: var(--papel);
   color: var(--papel);
@@ -593,6 +608,69 @@ footer.pie {
 }
 
 .pie .creditos { font-size: 0.72rem; color: #8891a5; }
+
+/* ---------- Página de gracias ---------- */
+
+.pagina-gracias {
+  padding: 84px 0 100px;
+  max-width: 680px;
+}
+
+.pagina-gracias .antetitulo {
+  font-size: 0.75rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--granate);
+  margin-bottom: 20px;
+}
+
+.pagina-gracias h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  margin-bottom: 18px;
+}
+
+.pagina-gracias .entradilla {
+  color: var(--tinta-suave);
+  margin-bottom: 40px;
+}
+
+.pasos-gracias {
+  list-style: none;
+  counter-reset: paso;
+  margin-bottom: 40px;
+}
+
+.pasos-gracias li {
+  counter-increment: paso;
+  padding: 20px 0 20px 58px;
+  border-top: 1px solid var(--linea);
+  position: relative;
+}
+
+.pasos-gracias li:last-child { border-bottom: 1px solid var(--linea); }
+
+.pasos-gracias li::before {
+  content: counter(paso, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 22px;
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  color: var(--granate);
+}
+
+.pasos-gracias strong { display: block; margin-bottom: 4px; }
+
+.pasos-gracias span { font-size: 0.93rem; color: var(--tinta-suave); }
+
+.nota-gracias {
+  margin-top: 26px;
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+  font-style: italic;
+}
 
 /* ---------- Páginas legales ---------- */
 
