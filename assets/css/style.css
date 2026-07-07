@@ -332,8 +332,8 @@ section.bloque.hueso { background: var(--papel-hueso); }
 
 .informe {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 64px;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
   align-items: center;
 }
 
@@ -701,6 +701,12 @@ footer.pie {
 .pagina-legal p, .pagina-legal li { color: var(--tinta-suave); margin-bottom: 12px; }
 
 .pagina-legal ul { padding-left: 22px; }
+
+/* ---------- Escritorio ---------- */
+
+@media (min-width: 881px) {
+  .barra { padding-left: 20px; }
+}
 
 /* ---------- Móvil ---------- */
 
