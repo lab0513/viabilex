@@ -191,7 +191,6 @@ nav.menu a.destacado:hover {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  filter: saturate(0.75) contrast(1.02);
 }
 
 .heroe figcaption {
@@ -348,7 +347,6 @@ section.bloque.hueso { background: var(--papel-hueso); }
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  filter: saturate(0.7);
 }
 
 ul.indice { list-style: none; }
